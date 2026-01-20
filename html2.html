@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thư viện ảnh tương tác</title>
+  <style>
+    figure {
+      display: inline-block;
+      margin: 10px;
+      border: 2px solid #ccc;
+      padding: 5px;
+    }
+    figure:focus {
+      outline: 3px solid blue;
+    }
+    img {
+      width: 200px;
+      height: auto;
+    }
+  </style>
+  <script>
+    function highlight(fig) {
+      console.log("Highlighting image");
+      fig.style.borderColor = "red";
+    }
+
+    function removeHighlight(fig) {
+      console.log("Removing highlight");
+      fig.style.borderColor = "#ccc";
+    }
+
+    function addTabIndex() {
+      console.log("Page loaded – adding tabindex");
+      const figures = document.querySelectorAll("figure");
+      for (let i = 0; i < figures.length; i++) {
+        figures[i].setAttribute("tabindex", "0");
+      }
+    }
+  </script>
+</head>
+
+<body onload="addTabIndex()">
+
+  <h1>Thư viện ảnh của tôi</h1>
+
+  <figure onmouseover="highlight(this)"
+          onmouseleave="removeHighlight(this)"
+          onfocus="highlight(this)"
+          onblur="removeHighlight(this)">
+    <img src="image1.jpg" alt="Mô tả hình ảnh 1">
+    <figcaption>Hình ảnh 1</figcaption>
+  </figure>
+
+  <figure onmouseover="highlight(this)"
+          onmouseleave="removeHighlight(this)"
+          onfocus="highlight(this)"
+          onblur="removeHighlight(this)">
+    <img src="image2.jpg" alt="Mô tả hình ảnh 2">
+    <figcaption>Hình ảnh 2</figcaption>
+  </figure>
+
+  <figure onmouseover="highlight(this)"
+          onmouseleave="removeHighlight(this)"
+          onfocus="highlight(this)"
+          onblur="removeHighlight(this)">
+    <img src="image3.jpg" alt="Mô tả hình ảnh 3">
+    <figcaption>Hình ảnh 3</figcaption>
+  </figure>
+
+  <figure onmouseover="highlight(this)"
+          onmouseleave="removeHighlight(this)"
+          onfocus="highlight(this)"
+          onblur="removeHighlight(this)">
+    <img src="image4.jpg" alt="Mô tả hình ảnh 4">
+    <figcaption>Hình ảnh 4</figcaption>
+  </figure>
+
+  <figure onmouseover="highlight(this)"
+          onmouseleave="removeHighlight(this)"
+          onfocus="highlight(this)"
+          onblur="removeHighlight(this)">
+    <img src="image5.jpg" alt="Mô tả hình ảnh 5">
+    <figcaption>Hình ảnh 5</figcaption>
+  </figure>
+
+  <figure onmouseover="highlight(this)"
+          onmouseleave="removeHighlight(this)"
+          onfocus="highlight(this)"
+          onblur="removeHighlight(this)">
+    <img src="image6.jpg" alt="Mô tả hình ảnh 6">
+    <figcaption>Hình ảnh 6</figcaption>
+  </figure>
+
+</body>
+</html>
